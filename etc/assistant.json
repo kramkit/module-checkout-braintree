@@ -1,0 +1,17 @@
+{
+    "acl": "KramKit_Checkout::config",
+    "cache_types": [],
+    "fields": {
+        "show_payment_guidance": {
+            "path": "kramkit_checkout/payment_guidance/braintree",
+            "title": "Braintree payment guidance",
+            "scopes": [
+                "default",
+                "websites",
+                "stores"
+            ],
+            "value": true,
+            "reason": "Explain what shoppers should expect when they continue with Braintree from order review."
+        }
+    }
+}

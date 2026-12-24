@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="KramKit\Checkout\Model\HostedMethods">
+        <arguments>
+            <argument name="guidancePaths" xsi:type="array">
+                <item name="braintree" xsi:type="string">kramkit_checkout/payment_guidance/braintree</item>
+            </argument>
+            <argument name="continuations" xsi:type="array">
+                <item name="braintree" xsi:type="object">KramKit\CheckoutBraintree\Model\CardPayment\Proxy</item>
+            </argument>
+        </arguments>
+    </type>
+</config>

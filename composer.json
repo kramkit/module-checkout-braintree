@@ -1,0 +1,25 @@
+{
+    "name": "kramkit/module-checkout-braintree",
+    "description": "Braintree Hosted Fields support for KramKit Checkout on Magento 2",
+    "type": "magento2-module",
+    "license": "MIT",
+    "homepage": "https://kramkit.com/",
+    "require": {
+        "kramkit/module-core": "^0.1",
+        "php": "^8.3",
+        "ext-ctype": "*",
+        "braintree/braintree_php": "^6.32",
+        "kramkit/module-checkout": "^0.6.2",
+        "magento/framework": "^103.0.9",
+        "magento/module-payment": "^100.4.9",
+        "magento/module-quote": "^101.2.9",
+        "magento/module-store": "^101.1.9",
+        "paypal/module-braintree-core": "~4.8.0"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {
+            "KramKit\\CheckoutBraintree\\": ""
+        }
+    }
+}

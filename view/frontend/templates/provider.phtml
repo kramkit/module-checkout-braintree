@@ -1,0 +1,46 @@
+<?php
+/** @var \Magento\Framework\Escaper $escaper */
+?>
+<fieldset class="kk-braintree">
+    <legend><?= $escaper->escapeHtml(__('Card details')) ?></legend>
+    <div id="kk-braintree-fields" class="kk-braintree-fields" hidden>
+        <div class="kk-braintree-number">
+            <label for="kk-braintree-number"><?= $escaper->escapeHtml(__('Card number')) ?></label>
+            <div class="kk-braintree-field" id="kk-braintree-number"
+                 data-label="<?= $escaper->escapeHtmlAttr(__('Card number')) ?>"></div>
+        </div>
+        <div id="kk-braintree-expiration-row">
+            <label for="kk-braintree-expiration"><?= $escaper->escapeHtml(__('Expiration date')) ?></label>
+            <div class="kk-braintree-field" id="kk-braintree-expiration"
+                 data-label="<?= $escaper->escapeHtmlAttr(__('Expiration date')) ?>"
+                 data-placeholder="<?= $escaper->escapeHtmlAttr(__('MM / YY')) ?>"></div>
+        </div>
+        <div id="kk-braintree-month-row" hidden>
+            <label for="kk-braintree-month"><?= $escaper->escapeHtml(__('Expiration month')) ?></label>
+            <div class="kk-braintree-field" id="kk-braintree-month"
+                 data-label="<?= $escaper->escapeHtmlAttr(__('Expiration month')) ?>"
+                 data-placeholder="<?= $escaper->escapeHtmlAttr(__('MM')) ?>"></div>
+        </div>
+        <div id="kk-braintree-year-row" hidden>
+            <label for="kk-braintree-year"><?= $escaper->escapeHtml(__('Expiration year')) ?></label>
+            <div class="kk-braintree-field" id="kk-braintree-year"
+                 data-label="<?= $escaper->escapeHtmlAttr(__('Expiration year')) ?>"
+                 data-placeholder="<?= $escaper->escapeHtmlAttr(__('YY')) ?>"></div>
+        </div>
+        <div id="kk-braintree-cvv-row" hidden>
+            <label for="kk-braintree-cvv"><?= $escaper->escapeHtml(__('Security code')) ?></label>
+            <div class="kk-braintree-field" id="kk-braintree-cvv"
+                 data-label="<?= $escaper->escapeHtmlAttr(__('Security code')) ?>"></div>
+        </div>
+    </div>
+    <p id="kk-braintree-status" role="status" aria-live="polite"
+       data-loading="<?= $escaper->escapeHtmlAttr(__('Loading secure card fields…')) ?>"
+       data-load-error="<?= $escaper->escapeHtmlAttr(__('Card payment could not load. Return to your order or choose another payment method.')) ?>"
+       data-card-error="<?= $escaper->escapeHtmlAttr(__('Check your card details and try again.')) ?>"
+       data-verification="<?= $escaper->escapeHtmlAttr(__('Verifying your card…')) ?>"
+       data-verification-error="<?= $escaper->escapeHtmlAttr(__('Card verification could not be completed. Try again or choose another payment method.')) ?>"
+       data-submitting="<?= $escaper->escapeHtmlAttr(__('Placing your order…')) ?>"></p>
+    <button id="kk-braintree-submit" type="submit" class="action primary" disabled>
+        <?= $escaper->escapeHtml(__('Pay and place order')) ?>
+    </button>
+</fieldset>
