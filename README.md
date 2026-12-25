@@ -2,6 +2,14 @@
 
 Accept new Braintree cards on the separate KramKit payment page. Braintree Hosted Fields collect the card details in provider iframes. The page submits a single-use payment method nonce to Magento. Magento's native Braintree payment method handles authorization, capture, invoice, refund and void.
 
+## Install with Composer
+
+This release candidate is for staging and provider sandbox testing. From your staging Magento project root, install the exact candidate with Composer.
+
+```sh
+composer require 'kramkit/module-checkout-braintree:0.1.0-rc.1'
+```
+
 ## Setup
 
 1. Install KramKit Checkout 0.6.2 or a later 0.6 release and Adobe Commerce or Magento Open Source with `paypal/module-braintree-core` 4.8.x and PHP 8.3 or later as supported by those dependencies.
